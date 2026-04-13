@@ -1,3 +1,4 @@
+import React from 'react';
 const categories = ['Conjuntos', 'Corpiños', 'Bombachas', 'Ofertas'];
 
 const products = [
